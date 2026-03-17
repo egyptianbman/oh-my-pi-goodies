@@ -26,9 +26,9 @@
   },
   "devDependencies": {
     "@oh-my-pi/pi-coding-agent": "*",
-    "@sinclair/typebox": "^0.34.0",
-    "@types/node": "^22.0.0",
-    "typescript": "^5.5.0"
+    "@sinclair/typebox": "^0.34.48",
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
   },
   "repository": {
     "type": "git",
