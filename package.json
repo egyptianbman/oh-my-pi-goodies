@@ -1,0 +1,40 @@
+{
+  "name": "oh-my-pi-goodies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open source extensions, skills, and tools for OMP (Oh-My-Pi)",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "check": "npm run lint && npm run typecheck",
+    "check:ci": "biome ci . && tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "extensions",
+    "skills",
+    "tools",
+    "ai-coding-agent"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.5",
+    "@oh-my-pi/pi-coding-agent": "*",
+    "@sinclair/typebox": "^0.34.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.0.18"
+  },
+  "license": "MIT",
+  "author": "Beshoy Girgis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/egyptianbman/oh-my-pi-goodies"
+  }
+}
